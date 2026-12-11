@@ -1,0 +1,16 @@
+# Labels, test videos and screenshots stay local
+annotation_data/
+tests/videos/
+tests/gui_run_data/
+tests/gui_shots/
+*.mp4
+*.avi
+*.mov
+*.MOV
+*.mkv
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
